@@ -106,12 +106,6 @@ Why?
 
 ---
 
-## 🎤 Viva Explanation (Short)
-
-This project predicts whether a telecom customer will leave the service using machine learning. We used Logistic Regression and achieved good accuracy after cleaning and processing the dataset.
-
----
-
 ## 📎 How to Run
 
 1. Open Google Colab
